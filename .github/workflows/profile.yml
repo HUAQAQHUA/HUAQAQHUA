@@ -1,0 +1,42 @@
+name: 更新个人主页
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 21 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/profile.yml'
+      - 'scripts/**'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'HUAQAQHUA/HUAQAQHUA' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: 检查日历路径和订阅处理
+        run: python3 -m unittest discover -s scripts
+      - name: 更新公开统计和最近文章
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BLOG_RSS_URL: ${{ vars.BLOG_RSS_URL }}
+        run: python3 scripts/profile_update.py
+      - name: 有变化时保存
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- README.md assets/activity.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "更新公开贡献日历和文章"
+            git push origin HEAD:main
+          fi
