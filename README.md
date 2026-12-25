@@ -9,10 +9,10 @@
 ### 平时常用
 
 <p>
-  <a href="https://www.python.org/"><img height="30" width="30" align="center" alt="" src="./assets/icons/python.svg"> Python</a>&nbsp;&nbsp;&nbsp;
-  <a href="https://nodejs.org/"><img height="30" width="30" align="center" alt="" src="./assets/icons/nodejs.svg"> Node.js</a>&nbsp;&nbsp;&nbsp;
-  <a href="https://dev.java/"><img height="30" width="30" align="center" alt="" src="./assets/icons/java.svg"> Java</a>&nbsp;&nbsp;&nbsp;
-  <a href="https://vuejs.org/"><img height="30" width="30" align="center" alt="" src="./assets/icons/vuejs.svg"> Vue</a>
+  <a href="https://www.python.org/"><img height="24" width="24" align="center" alt="" src="./assets/icons/python.svg"> Python</a>&nbsp;
+  <a href="https://nodejs.org/"><img height="24" width="24" align="center" alt="" src="./assets/icons/nodejs.svg"> Node.js</a>&nbsp;
+  <a href="https://dev.java/"><img height="24" width="24" align="center" alt="" src="./assets/icons/java.svg"> Java</a>&nbsp;
+  <a href="https://vuejs.org/"><img height="24" width="24" align="center" alt="" src="./assets/icons/vuejs.svg"> Vue</a>
 </p>
 
 <!-- posts:start -->
