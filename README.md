@@ -6,14 +6,14 @@
 
 最近在给自己搭博客。想写写怎么花了半天改好一行代码，也想记点过两天就会忘的小事。
 
-### 平时常用
+### 平时折腾的东西
 
-<p>
-  <a href="https://www.python.org/"><img height="24" width="24" align="center" alt="" src="./assets/icons/python.svg"> Python</a>&nbsp;
-  <a href="https://nodejs.org/"><img height="24" width="24" align="center" alt="" src="./assets/icons/nodejs.svg"> Node.js</a>&nbsp;
-  <a href="https://dev.java/"><img height="24" width="24" align="center" alt="" src="./assets/icons/java.svg"> Java</a>&nbsp;
-  <a href="https://vuejs.org/"><img height="24" width="24" align="center" alt="" src="./assets/icons/vuejs.svg"> Vue</a>
-</p>
+常用 [Python](https://www.python.org/)、[Node.js](https://nodejs.org/)、[Java](https://dev.java/) 和 [Vue](https://vuejs.org/)。下面也放了些我感兴趣、想继续学的技术。
+
+<picture>
+  <source media="(max-width: 640px)" srcset="./assets/stack-mobile.svg">
+  <img width="100%" src="./assets/stack.svg" alt="编程语言有 Python、Java、JavaScript、TypeScript、SQL。前端有 Vue、HTML5、CSS3、Vite、Element Plus。后端有 Node.js、Spring Boot、FastAPI。数据库有 MySQL、Redis、SQLite。运维和工具有 Linux、Docker、Nginx、Git、GitHub、VS Code。AI 工具有 Codex、OpenCode、Claude、DeepSeek。">
+</picture>
 
 <!-- posts:start -->
 <!-- posts:end -->
