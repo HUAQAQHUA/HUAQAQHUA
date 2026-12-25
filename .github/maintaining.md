@@ -1,6 +1,6 @@
 # 维护个人主页
 
-修改 `README.md` 就能更新简介。横幅是 [夜泊](../assets/night.svg)，字体和图标来源见 [素材说明](../assets/credits.md)。
+修改 `README.md` 就能更新简介。当前横幅是[海边](../assets/shore.svg)，照片嵌在 SVG 的 `image` 元素里。旧版[夜泊](../assets/night.svg)仍可使用。字体和图标来源见[素材说明](../assets/credits.md)。
 
 [更新个人主页](https://github.com/HUAQAQHUA/HUAQAQHUA/actions/workflows/profile.yml) 每天运行一次，也可以在 Actions 页面手动运行。它只改动 `assets/activity.svg` 和 README 里标有 `posts` 与 `activity` 的区域。修改其他段落时保留这两组注释即可。
 

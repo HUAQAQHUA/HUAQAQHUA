@@ -1,6 +1,6 @@
 # 素材说明
 
-[夜泊](night.svg) 是为对愁眠绘制的江南夜景。题字使用 [马善政楷书](https://fonts.google.com/specimen/Ma+Shan+Zheng) 的字形，[字体许可](MaShanZheng-OFL.txt) 随附。
+[海边](shore.svg) 使用对愁眠提供的照片，沿用[夜泊](night.svg)的题字与印章。题字使用 [马善政楷书](https://fonts.google.com/specimen/Ma+Shan+Zheng) 的字形，[字体许可](MaShanZheng-OFL.txt) 随附。
 
 ## 常用和感兴趣的技术
 
