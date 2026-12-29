@@ -23,7 +23,9 @@
 ### GitHub 日常
 
 <!-- activity:start -->
-近一年 **1** 天有贡献，累计 **6** 次　·　公开仓库 **1** 个　·　[收藏 **17** 个项目](https://github.com/HUAQAQHUA?tab=stars)
+近一年 **2** 天有贡献，累计 **8** 次　·　公开仓库 **2** 个　·　[收藏 **18** 个项目](https://github.com/HUAQAQHUA?tab=stars)
+
+公开项目里常用的语言　Python
 
 <img src="./assets/activity.svg" width="100%" alt="蓝色像素小蛇游过过去一年的公开贡献日历">
 <!-- activity:end -->
