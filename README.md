@@ -23,7 +23,7 @@
 ### GitHub 日常
 
 <!-- activity:start -->
-近一年 **86** 天有贡献，累计 **498** 次　·　公开仓库 **2** 个　·　[收藏 **18** 个项目](https://github.com/HUAQAQHUA?tab=stars)
+近一年 **86** 天有贡献，累计 **502** 次　·　公开仓库 **2** 个　·　[收藏 **18** 个项目](https://github.com/HUAQAQHUA?tab=stars)
 
 公开项目里常用的语言　Python
 
